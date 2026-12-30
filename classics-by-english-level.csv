@@ -1,0 +1,308 @@
+title,author,year,english_level,words,average_sentence_words,uncommon_words_percent,reading_hours_at_200_wpm,gutenberg_id,page
+The Tale of Peter Rabbit,Beatrix Potter,1902,Easy,1031,16.8,13.8,0.1,14838,https://afsanareader.com/books/the-tale-of-peter-rabbit.html
+The Raven,Edgar Allan Poe,1845,Medium,1096,,27.2,0.1,1065,https://afsanareader.com/books/the-raven.html
+The Gift of the Magi,O. Henry,1905,Easy,2079,13.4,15.8,0.2,7256,https://afsanareader.com/books/the-gift-of-the-magi.html
+A Modest Proposal,Jonathan Swift,1729,Hard,3420,50.2,17.6,0.3,1080,https://afsanareader.com/books/a-modest-proposal.html
+An Occurrence at Owl Creek Bridge,Ambrose Bierce,1890,Medium,3782,18.6,19.9,0.3,375,https://afsanareader.com/books/an-occurrence-at-owl-creek-bridge.html
+The Monkey's Paw,W. W. Jacobs,1902,Easy,3984,13.6,17.0,0.3,12122,https://afsanareader.com/books/the-monkeys-paw.html
+The Velveteen Rabbit,Margery Williams,1922,Easy,3990,16.7,11.8,0.3,11757,https://afsanareader.com/books/the-velveteen-rabbit.html
+The Marriage of Heaven and Hell,William Blake,1790,Hard,4621,17.3,20.0,0.4,45315,https://afsanareader.com/books/the-marriage-of-heaven-and-hell.html
+Songs of Innocence and of Experience,William Blake,1794,Medium,5560,,23.5,0.5,1934,https://afsanareader.com/books/songs-of-innocence-and-of-experience.html
+Stray Birds,Rabindranath Tagore,1916,Easy,5615,,16.1,0.5,6524,https://afsanareader.com/books/stray-birds.html
+The Yellow Wallpaper,Charlotte Perkins Gilman,1892,Easy,6173,16.1,11.6,0.5,1952,https://afsanareader.com/books/the-yellow-wallpaper.html
+The Fall of the House of Usher,Edgar Allan Poe,1839,Medium,7208,29.0,23.5,0.6,932,https://afsanareader.com/books/the-fall-of-the-house-of-usher.html
+As a Man Thinketh,James Allen,1903,Medium,7630,26.2,17.7,0.6,4507,https://afsanareader.com/books/as-a-man-thinketh.html
+On the Duty of Civil Disobedience,Henry David Thoreau,1849,Hard,9449,27.1,13.4,0.8,71,https://afsanareader.com/books/on-the-duty-of-civil-disobedience.html
+The Tao Te Ching,Laozi,-400,Hard,10412,,14.1,0.9,216,https://afsanareader.com/books/the-tao-te-ching.html
+The Enchiridion,Epictetus,125,Easy,10767,14.3,14.9,0.9,45109,https://afsanareader.com/books/the-enchiridion.html
+The Communist Manifesto,Karl Marx and Friedrich Engels,1848,Hard,11553,24.5,18.9,1.0,61,https://afsanareader.com/books/the-communist-manifesto.html
+The Canterville Ghost,Oscar Wilde,1887,Easy,11774,26.4,16.0,1.0,14522,https://afsanareader.com/books/the-canterville-ghost.html
+The Dhammapada,Translated by F. Max Müller,-250,Easy,11784,,17.6,1.0,2017,https://afsanareader.com/books/the-dhammapada.html
+The Call of Cthulhu,H. P. Lovecraft,1928,Medium,12040,27.4,21.7,1.0,68283,https://afsanareader.com/books/the-call-of-cthulhu.html
+The Legend of Sleepy Hollow,Washington Irving,1820,Medium,12341,35.1,22.4,1.0,41,https://afsanareader.com/books/the-legend-of-sleepy-hollow.html
+The Prophet,Kahlil Gibran,1923,Medium,12517,16.2,14.6,1.0,58585,https://afsanareader.com/books/the-prophet.html
+How to Live on 24 Hours a Day,Arnold Bennett,1908,Easy,13020,18.0,14.1,1.1,2274,https://afsanareader.com/books/how-to-live-on-24-hours-a-day.html
+Gitanjali,Rabindranath Tagore,1912,Easy,14527,,18.4,1.2,7164,https://afsanareader.com/books/gitanjali.html
+"Bartleby, the Scrivener",Herman Melville,1853,Medium,14576,18.4,18.6,1.2,11231,https://afsanareader.com/books/bartleby-the-scrivener.html
+Poetics,Aristotle,-335,Hard,15256,22.5,19.3,1.3,1974,https://afsanareader.com/books/poetics.html
+Nature,Ralph Waldo Emerson,1836,Hard,15414,19.4,18.4,1.3,29433,https://afsanareader.com/books/nature.html
+Apology,Plato,-399,Easy,16217,28.8,12.3,1.4,1656,https://afsanareader.com/books/apology.html
+The Happy Prince and Other Tales,Oscar Wilde,1888,Easy,16460,15.8,10.5,1.4,902,https://afsanareader.com/books/the-happy-prince-and-other-tales.html
+A Midsummer Night's Dream,William Shakespeare,1596,Medium,17401,,21.5,1.5,1514,https://afsanareader.com/books/a-midsummer-nights-dream.html
+Shakespeare's Sonnets,William Shakespeare,1609,Hard,17762,,25.7,1.5,1041,https://afsanareader.com/books/shakespeares-sonnets.html
+De Profundis,Oscar Wilde,1905,Hard,17799,22.9,14.2,1.5,921,https://afsanareader.com/books/de-profundis.html
+Macbeth,William Shakespeare,1606,Hard,18566,,20.1,1.5,1533,https://afsanareader.com/books/macbeth.html
+What Men Live By and Other Tales,Leo Tolstoy,1885,Easy,18922,15.5,11.3,1.6,6157,https://afsanareader.com/books/what-men-live-by-and-other-tales.html
+Anthem,Ayn Rand,1938,Easy,19101,15.0,8.6,1.6,1250,https://afsanareader.com/books/anthem.html
+Doctor Faustus,Christopher Marlowe,1592,Hard,19696,,22.0,1.6,779,https://afsanareader.com/books/doctor-faustus.html
+Lady Windermere's Fan,Oscar Wilde,1892,Easy,20145,,9.2,1.7,790,https://afsanareader.com/books/lady-windermeres-fan.html
+The Bhagavad Gita,Translated by Edwin Arnold,1885,Hard,20601,,22.5,1.7,2388,https://afsanareader.com/books/the-bhagavad-gita.html
+The Importance of Being Earnest,Oscar Wilde,1895,Easy,20735,,12.2,1.7,844,https://afsanareader.com/books/the-importance-of-being-earnest.html
+Common Sense,Thomas Paine,1776,Medium,21994,30.4,16.7,1.8,147,https://afsanareader.com/books/common-sense.html
+The Metamorphosis,Franz Kafka,1915,Easy,22048,28.1,9.5,1.8,5200,https://afsanareader.com/books/the-metamorphosis.html
+The Tempest,William Shakespeare,1611,Hard,22633,,22.8,1.9,23042,https://afsanareader.com/books/the-tempest.html
+Discourse on the Method,René Descartes,1637,Hard,23060,80.9,14.6,1.9,59,https://afsanareader.com/books/discourse-on-the-method.html
+Winnie-the-Pooh,A. A. Milne,1926,Easy,23323,11.8,7.3,1.9,67098,https://afsanareader.com/books/winnie-the-pooh.html
+Strange Case of Dr Jekyll and Mr Hyde,Robert Louis Stevenson,1886,Medium,25787,22.1,15.3,2.1,43,https://afsanareader.com/books/strange-case-of-dr-jekyll-and-mr-hyde.html
+Romeo and Juliet,William Shakespeare,1597,Hard,26122,,22.6,2.2,1513,https://afsanareader.com/books/romeo-and-juliet.html
+Alice's Adventures in Wonderland,Lewis Carroll,1865,Easy,26776,16.5,9.9,2.2,11,https://afsanareader.com/books/alices-adventures-in-wonderland.html
+A Doll's House,Henrik Ibsen,1879,Easy,26839,,8.0,2.2,2542,https://afsanareader.com/books/a-dolls-house.html
+Utilitarianism,John Stuart Mill,1861,Hard,27707,39.6,17.5,2.3,11224,https://afsanareader.com/books/utilitarianism.html
+Carmilla,Joseph Sheridan Le Fanu,1872,Easy,28231,19.4,15.7,2.4,10007,https://afsanareader.com/books/carmilla.html
+A Christmas Carol,Charles Dickens,1843,Easy,28848,15.8,15.1,2.4,46,https://afsanareader.com/books/a-christmas-carol.html
+The Analects,Confucius,-400,Hard,29126,9.0,14.4,2.4,3330,https://afsanareader.com/books/the-analects.html
+Just So Stories,Rudyard Kipling,1902,Easy,29838,17.2,10.1,2.5,2781,https://afsanareader.com/books/just-so-stories.html
+Through the Looking-Glass,Lewis Carroll,1871,Easy,30153,13.8,10.9,2.5,12,https://afsanareader.com/books/through-the-looking-glass.html
+Fundamental Principles of the Metaphysic of Morals,Immanuel Kant,1785,Hard,30849,43.5,16.2,2.6,5682,https://afsanareader.com/books/fundamental-principles-of-the-metaphysic-of-morals.html
+Poems by Emily Dickinson,Emily Dickinson,1890,Medium,30911,,23.4,2.6,12242,https://afsanareader.com/books/poems-by-emily-dickinson.html
+The Call of the Wild,Jack London,1903,Medium,32131,18.7,18.3,2.7,215,https://afsanareader.com/books/the-call-of-the-wild.html
+Hamlet,William Shakespeare,1603,Hard,32143,,19.0,2.7,1524,https://afsanareader.com/books/hamlet.html
+The Time Machine,H. G. Wells,1895,Easy,32763,16.9,17.1,2.7,35,https://afsanareader.com/books/the-time-machine.html
+Symposium,Plato,-380,Hard,32777,30.3,13.2,2.7,1600,https://afsanareader.com/books/symposium.html
+"Bushido, the Soul of Japan",Inazo Nitobe,1900,Medium,33842,24.6,19.7,2.8,12096,https://afsanareader.com/books/bushido-the-soul-of-japan.html
+Pygmalion,George Bernard Shaw,1913,Medium,33862,,13.4,2.8,3825,https://afsanareader.com/books/pygmalion.html
+Ethan Frome,Edith Wharton,1911,Medium,35074,19.6,14.3,2.9,4517,https://afsanareader.com/books/ethan-frome.html
+Candide,Voltaire,1759,Medium,35833,18.2,15.2,3.0,19942,https://afsanareader.com/books/candide.html
+The Castle of Otranto,Horace Walpole,1764,Hard,36877,16.3,20.5,3.1,696,https://afsanareader.com/books/the-castle-of-otranto.html
+"Plays of Sophocles: Oedipus the King, Oedipus at Colonus, Antigone",Sophocles,-429,Hard,37574,,26.1,3.1,31,https://afsanareader.com/books/plays-of-sophocles-oedipus-the-king-oedipus-at-colonus-antigone.html
+Daddy-Long-Legs,Jean Webster,1912,Easy,37670,14.6,12.6,3.1,157,https://afsanareader.com/books/daddy-long-legs.html
+Kwaidan,Lafcadio Hearn,1904,Easy,37671,20.3,15.8,3.1,1210,https://afsanareader.com/books/kwaidan.html
+The Divine Comedy: Hell,Dante Alighieri,1321,Hard,38130,,21.4,3.2,1001,https://afsanareader.com/books/the-divine-comedy-hell.html
+Phaedrus,Plato,-370,Hard,38361,30.8,14.3,3.2,1636,https://afsanareader.com/books/phaedrus.html
+"Faust, Part One",Johann Wolfgang von Goethe,1808,Hard,38497,,23.6,3.2,14591,https://afsanareader.com/books/faust-part-one.html
+Heart of Darkness,Joseph Conrad,1899,Hard,38774,15.4,17.6,3.2,219,https://afsanareader.com/books/heart-of-darkness.html
+Spoon River Anthology,Edgar Lee Masters,1915,Medium,39081,,17.1,3.3,1280,https://afsanareader.com/books/spoon-river-anthology.html
+Siddhartha,Hermann Hesse,1922,Easy,39320,21.5,11.3,3.3,2500,https://afsanareader.com/books/siddhartha.html
+Beowulf,"Unknown, translated by J. Lesslie Hall",1000,Hard,39733,,23.8,3.3,16328,https://afsanareader.com/books/beowulf.html
+The Wonderful Wizard of Oz,L. Frank Baum,1900,Easy,39767,18.0,9.7,3.3,55,https://afsanareader.com/books/the-wonderful-wizard-of-oz.html
+The Adventures of Pinocchio,Carlo Collodi,1883,Easy,40072,12.6,11.2,3.3,500,https://afsanareader.com/books/the-adventures-of-pinocchio.html
+Narrative of the Life of Frederick Douglass,Frederick Douglass,1845,Medium,41148,20.8,15.4,3.4,23,https://afsanareader.com/books/narrative-of-the-life-of-frederick-douglass.html
+The Thirty-Nine Steps,John Buchan,1915,Easy,41437,15.7,13.8,3.5,558,https://afsanareader.com/books/the-thirty-nine-steps.html
+Aesop's Fables,Aesop,-600,Easy,41591,23.8,12.4,3.5,11339,https://afsanareader.com/books/aesops-fables.html
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,1774,Medium,42705,18.3,17.1,3.6,2527,https://afsanareader.com/books/the-sorrows-of-young-werther.html
+The Turn of the Screw,Henry James,1898,Hard,42866,17.8,12.6,3.6,209,https://afsanareader.com/books/the-turn-of-the-screw.html
+The Consolation of Philosophy,Boethius,524,Hard,42898,22.1,21.3,3.6,14328,https://afsanareader.com/books/the-consolation-of-philosophy.html
+Phaedo,Plato,-380,Hard,42986,29.4,12.2,3.6,1658,https://afsanareader.com/books/phaedo.html
+The Problems of Philosophy,Bertrand Russell,1912,Medium,43143,27.7,13.3,3.6,5827,https://afsanareader.com/books/the-problems-of-philosophy.html
+The Sign of the Four,Arthur Conan Doyle,1890,Easy,43602,15.1,13.4,3.6,2097,https://afsanareader.com/books/the-sign-of-the-four.html
+Utopia,Thomas More,1516,Hard,43607,55.6,12.9,3.6,2130,https://afsanareader.com/books/utopia.html
+A Study in Scarlet,Arthur Conan Doyle,1887,Easy,43756,16.5,15.0,3.6,244,https://afsanareader.com/books/a-study-in-scarlet.html
+The Island of Doctor Moreau,H. G. Wells,1896,Medium,44230,15.4,18.0,3.7,159,https://afsanareader.com/books/the-island-of-doctor-moreau.html
+Notes from Underground,Fyodor Dostoevsky,1864,Hard,44382,17.1,14.2,3.7,600,https://afsanareader.com/books/notes-from-underground.html
+The Red Badge of Courage,Stephen Crane,1895,Medium,46461,12.8,21.0,3.9,73,https://afsanareader.com/books/the-red-badge-of-courage.html
+Peter Pan,J. M. Barrie,1911,Medium,47518,16.4,13.1,4.0,16,https://afsanareader.com/books/peter-pan.html
+The Great Gatsby,F. Scott Fitzgerald,1925,Medium,48676,15.2,14.4,4.1,64317,https://afsanareader.com/books/the-great-gatsby.html
+The Invisible Man,H. G. Wells,1897,Easy,49169,12.9,17.4,4.1,5230,https://afsanareader.com/books/the-invisible-man.html
+The Prince,Niccolò Machiavelli,1532,Hard,49828,37.1,13.3,4.2,1232,https://afsanareader.com/books/the-prince.html
+My Man Jeeves,P. G. Wodehouse,1919,Easy,51343,12.3,11.0,4.3,8164,https://afsanareader.com/books/my-man-jeeves.html
+The Princess and the Goblin,George MacDonald,1872,Easy,51378,16.3,11.8,4.3,708,https://afsanareader.com/books/the-princess-and-the-goblin.html
+The Jungle Book,Rudyard Kipling,1894,Medium,51741,15.9,14.5,4.3,236,https://afsanareader.com/books/the-jungle-book.html
+On Liberty,John Stuart Mill,1859,Hard,52244,36.8,16.0,4.4,34901,https://afsanareader.com/books/on-liberty.html
+The Four Million,O. Henry,1906,Medium,52700,15.0,18.2,4.4,2776,https://afsanareader.com/books/the-four-million.html
+Herland,Charlotte Perkins Gilman,1915,Easy,53344,16.0,12.6,4.4,32,https://afsanareader.com/books/herland.html
+Five Children and It,E. Nesbit,1902,Easy,53620,15.0,12.2,4.5,778,https://afsanareader.com/books/five-children-and-it.html
+The Tragedy of Pudd'nhead Wilson,Mark Twain,1894,Medium,54060,18.6,16.2,4.5,102,https://afsanareader.com/books/the-tragedy-of-puddnhead-wilson.html
+The Extraordinary Adventures of Arsène Lupin,Maurice Leblanc,1907,Easy,54330,12.6,16.3,4.5,6133,https://afsanareader.com/books/the-extraordinary-adventures-of-arsene-lupin.html
+O Pioneers!,Willa Cather,1913,Easy,56059,13.8,12.4,4.7,24,https://afsanareader.com/books/o-pioneers.html
+Andersen's Fairy Tales,Hans Christian Andersen,1835,Easy,56115,17.8,12.6,4.7,1597,https://afsanareader.com/books/andersens-fairy-tales.html
+Pollyanna,Eleanor H. Porter,1913,Easy,57161,12.6,12.4,4.8,1450,https://afsanareader.com/books/pollyanna.html
+The Mysterious Affair at Styles,Agatha Christie,1920,Easy,57245,11.4,14.0,4.8,863,https://afsanareader.com/books/the-mysterious-affair-at-styles.html
+An Enquiry Concerning Human Understanding,David Hume,1748,Hard,57266,30.3,18.5,4.8,9662,https://afsanareader.com/books/an-enquiry-concerning-human-understanding.html
+The Pilgrim's Progress,John Bunyan,1678,Hard,57398,18.1,12.9,4.8,131,https://afsanareader.com/books/the-pilgrims-progress.html
+The Valley of Fear,Arthur Conan Doyle,1915,Easy,58262,14.3,12.0,4.9,3289,https://afsanareader.com/books/the-valley-of-fear.html
+The Garden Party and Other Stories,Katherine Mansfield,1922,Easy,58272,10.6,14.5,4.9,1429,https://afsanareader.com/books/the-garden-party-and-other-stories.html
+The Man Who Was Thursday,G. K. Chesterton,1908,Medium,58574,16.1,16.1,4.9,1695,https://afsanareader.com/books/the-man-who-was-thursday.html
+The Hound of the Baskervilles,Arthur Conan Doyle,1902,Easy,59630,16.6,13.3,5.0,2852,https://afsanareader.com/books/the-hound-of-the-baskervilles.html
+The Wind in the Willows,Kenneth Grahame,1908,Medium,59688,18.1,15.0,5.0,289,https://afsanareader.com/books/the-wind-in-the-willows.html
+The Railway Children,E. Nesbit,1906,Easy,60179,13.6,11.2,5.0,1874,https://afsanareader.com/books/the-railway-children.html
+Black Beauty,Anna Sewell,1877,Easy,60245,23.7,9.6,5.0,271,https://afsanareader.com/books/black-beauty.html
+The War of the Worlds,H. G. Wells,1898,Medium,60625,18.1,18.3,5.1,36,https://afsanareader.com/books/the-war-of-the-worlds.html
+The Devil's Dictionary,Ambrose Bierce,1906,Medium,60768,14.9,22.2,5.1,972,https://afsanareader.com/books/the-devils-dictionary.html
+Beasts and Super-Beasts,Saki,1914,Medium,62527,20.6,16.2,5.2,269,https://afsanareader.com/books/beasts-and-super-beasts.html
+The Imitation of Christ,Thomas à Kempis,1427,Hard,62645,19.4,22.1,5.2,1653,https://afsanareader.com/books/the-imitation-of-christ.html
+Around the World in Eighty Days,Jules Verne,1873,Easy,63851,18.1,17.2,5.3,103,https://afsanareader.com/books/around-the-world-in-eighty-days.html
+Beyond Good and Evil,Friedrich Nietzsche,1886,Hard,64058,32.2,19.2,5.3,4363,https://afsanareader.com/books/beyond-good-and-evil.html
+Orthodoxy,G. K. Chesterton,1908,Hard,64102,20.3,16.1,5.3,130,https://afsanareader.com/books/orthodoxy.html
+Mrs. Dalloway,Virginia Woolf,1925,Hard,64420,17.7,14.3,5.4,71865,https://afsanareader.com/books/mrs-dalloway.html
+Washington Square,Henry James,1880,Medium,64425,15.9,12.2,5.4,2870,https://afsanareader.com/books/washington-square.html
+The Awakening,Kate Chopin,1899,Medium,64577,14.8,15.5,5.4,160,https://afsanareader.com/books/the-awakening.html
+A Little Princess,Frances Hodgson Burnett,1905,Easy,67163,14.4,12.7,5.6,146,https://afsanareader.com/books/a-little-princess.html
+A Room with a View,E. M. Forster,1908,Medium,67511,12.0,14.0,5.6,2641,https://afsanareader.com/books/a-room-with-a-view.html
+A Princess of Mars,Edgar Rice Burroughs,1912,Easy,67655,28.3,16.2,5.6,62,https://afsanareader.com/books/a-princess-of-mars.html
+Three Men in a Boat,Jerome K. Jerome,1889,Easy,67982,20.3,12.9,5.7,308,https://afsanareader.com/books/three-men-in-a-boat.html
+Dubliners,James Joyce,1914,Medium,68021,14.5,14.3,5.7,2814,https://afsanareader.com/books/dubliners.html
+The Sun Also Rises,Ernest Hemingway,1926,Easy,68491,9.6,9.7,5.7,67138,https://afsanareader.com/books/the-sun-also-rises.html
+The Home and the World,Rabindranath Tagore,1916,Medium,68682,14.7,13.7,5.7,7166,https://afsanareader.com/books/the-home-and-the-world.html
+Agnes Grey,Anne Brontë,1847,Easy,68716,28.6,15.2,5.7,767,https://afsanareader.com/books/agnes-grey.html
+Treasure Island,Robert Louis Stevenson,1883,Medium,69089,17.0,14.3,5.8,120,https://afsanareader.com/books/treasure-island.html
+The First Men in the Moon,H. G. Wells,1901,Easy,69121,16.0,17.4,5.8,1013,https://afsanareader.com/books/the-first-men-in-the-moon.html
+The Souls of Black Folk,W. E. B. Du Bois,1903,Hard,69850,25.9,17.0,5.8,408,https://afsanareader.com/books/the-souls-of-black-folk.html
+The Blue Castle,L. M. Montgomery,1926,Easy,69978,11.7,14.3,5.8,67979,https://afsanareader.com/books/the-blue-castle.html
+Japanese Fairy Tales,Yei Theodora Ozaki,1903,Easy,71081,19.9,12.0,5.9,4018,https://afsanareader.com/books/japanese-fairy-tales.html
+The Prince and the Pauper,Mark Twain,1881,Medium,71117,19.0,19.3,5.9,1837,https://afsanareader.com/books/the-prince-and-the-pauper.html
+The Murder of Roger Ackroyd,Agatha Christie,1926,Easy,71349,10.6,12.2,5.9,69087,https://afsanareader.com/books/the-murder-of-roger-ackroyd.html
+Meditations,Marcus Aurelius,180,Hard,71923,22.4,18.3,6.0,2680,https://afsanareader.com/books/meditations.html
+The Lady with the Dog and Other Stories,Anton Chekhov,1899,Easy,72038,15.9,13.9,6.0,13415,https://afsanareader.com/books/the-lady-with-the-dog-and-other-stories.html
+Cranford,Elizabeth Gaskell,1853,Medium,72102,25.8,12.5,6.0,394,https://afsanareader.com/books/cranford.html
+Silas Marner,George Eliot,1861,Medium,72155,26.5,13.8,6.0,550,https://afsanareader.com/books/silas-marner.html
+The Adventures of Tom Sawyer,Mark Twain,1876,Easy,72187,14.7,15.9,6.0,74,https://afsanareader.com/books/the-adventures-of-tom-sawyer.html
+The King in Yellow,Robert W. Chambers,1895,Medium,72436,16.7,17.9,6.0,8492,https://afsanareader.com/books/the-king-in-yellow.html
+The Wisdom of Father Brown,G. K. Chesterton,1914,Medium,72451,19.1,16.1,6.0,223,https://afsanareader.com/books/the-wisdom-of-father-brown.html
+White Fang,Jack London,1906,Medium,73068,15.2,17.7,6.1,910,https://afsanareader.com/books/white-fang.html
+"Right Ho, Jeeves",P. G. Wodehouse,1934,Easy,74680,13.6,14.3,6.2,10554,https://afsanareader.com/books/right-ho-jeeves.html
+On the Nature of Things,Lucretius,-55,Hard,74688,,22.5,6.2,785,https://afsanareader.com/books/on-the-nature-of-things.html
+Essays: First Series,Ralph Waldo Emerson,1841,Hard,74732,20.7,17.2,6.2,2944,https://afsanareader.com/books/essays-first-series.html
+Frankenstein,Mary Shelley,1818,Medium,75201,22.6,19.3,6.3,84,https://afsanareader.com/books/frankenstein.html
+The Moon and Sixpence,W. Somerset Maugham,1919,Easy,75320,15.3,13.5,6.3,222,https://afsanareader.com/books/the-moon-and-sixpence.html
+Autobiography of Benjamin Franklin,Benjamin Franklin,1791,Easy,75506,29.1,14.5,6.3,20203,https://afsanareader.com/books/autobiography-of-benjamin-franklin.html
+The Secret Adversary,Agatha Christie,1922,Easy,76187,9.9,13.9,6.3,1155,https://afsanareader.com/books/the-secret-adversary.html
+The Lost World,Arthur Conan Doyle,1912,Easy,76751,17.8,15.8,6.4,139,https://afsanareader.com/books/the-lost-world.html
+Up from Slavery,Booker T. Washington,1901,Easy,77292,26.4,10.1,6.4,2376,https://afsanareader.com/books/up-from-slavery.html
+Anne of the Island,L. M. Montgomery,1915,Easy,77692,13.2,14.2,6.5,51,https://afsanareader.com/books/anne-of-the-island.html
+Northanger Abbey,Jane Austen,1817,Medium,77813,22.0,13.0,6.5,121,https://afsanareader.com/books/northanger-abbey.html
+The Enchanted April,Elizabeth von Arnim,1922,Easy,79129,17.4,11.7,6.6,16389,https://afsanareader.com/books/the-enchanted-april.html
+The Innocence of Father Brown,G. K. Chesterton,1911,Medium,79541,17.9,16.4,6.6,204,https://afsanareader.com/books/the-innocence-of-father-brown.html
+The Picture of Dorian Gray,Oscar Wilde,1890,Medium,79747,12.3,14.7,6.6,174,https://afsanareader.com/books/the-picture-of-dorian-gray.html
+Paradise Lost,John Milton,1667,Hard,80682,,25.9,6.7,26,https://afsanareader.com/books/paradise-lost.html
+The Secret Garden,Frances Hodgson Burnett,1911,Easy,81409,13.8,11.3,6.8,113,https://afsanareader.com/books/the-secret-garden.html
+Piccadilly Jim,P. G. Wodehouse,1917,Easy,81467,12.3,14.0,6.8,2005,https://afsanareader.com/books/piccadilly-jim.html
+My Ántonia,Willa Cather,1918,Easy,82186,16.6,13.6,6.8,242,https://afsanareader.com/books/my-antonia.html
+Kidnapped,Robert Louis Stevenson,1886,Medium,82486,22.2,12.1,6.9,421,https://afsanareader.com/books/kidnapped.html
+This Side of Paradise,F. Scott Fitzgerald,1920,Medium,82497,15.7,16.0,6.9,805,https://afsanareader.com/books/this-side-of-paradise.html
+The Interesting Narrative of the Life of Olaudah Equiano,Olaudah Equiano,1789,Hard,82892,32.2,13.9,6.9,15399,https://afsanareader.com/books/the-interesting-narrative-of-the-life-of-olaudah-equiano.html
+Incidents in the Life of a Slave Girl,Harriet Jacobs,1861,Medium,83591,16.6,13.8,7.0,11030,https://afsanareader.com/books/incidents-in-the-life-of-a-slave-girl.html
+Twelve Years a Slave,Solomon Northup,1853,Medium,83654,20.9,17.0,7.0,45631,https://afsanareader.com/books/twelve-years-a-slave.html
+Persuasion,Jane Austen,1817,Medium,83687,22.5,12.0,7.0,105,https://afsanareader.com/books/persuasion.html
+The Trial,Franz Kafka,1925,Medium,84220,21.9,9.6,7.0,7849,https://afsanareader.com/books/the-trial.html
+Erewhon,Samuel Butler,1872,Medium,84819,33.1,13.3,7.1,1906,https://afsanareader.com/books/erewhon.html
+A Portrait of the Artist as a Young Man,James Joyce,1916,Hard,84936,16.3,18.5,7.1,4217,https://afsanareader.com/books/a-portrait-of-the-artist-as-a-young-man.html
+The Scarlet Letter,Nathaniel Hawthorne,1850,Hard,85245,23.9,20.2,7.1,25344,https://afsanareader.com/books/the-scarlet-letter.html
+The Scarlet Pimpernel,Baroness Orczy,1905,Easy,85483,15.0,16.9,7.1,60,https://afsanareader.com/books/the-scarlet-pimpernel.html
+The Phantom of the Opera,Gaston Leroux,1910,Medium,85540,13.3,13.6,7.1,175,https://afsanareader.com/books/the-phantom-of-the-opera.html
+A Journey to the Centre of the Earth,Jules Verne,1864,Easy,86393,16.5,19.1,7.2,18857,https://afsanareader.com/books/a-journey-to-the-centre-of-the-earth.html
+Tarzan of the Apes,Edgar Rice Burroughs,1912,Easy,86466,20.3,17.4,7.2,78,https://afsanareader.com/books/tarzan-of-the-apes.html
+A Vindication of the Rights of Woman,Mary Wollstonecraft,1792,Hard,86761,33.5,20.4,7.2,3420,https://afsanareader.com/books/a-vindication-of-the-rights-of-woman.html
+The Iron Heel,Jack London,1908,Medium,88603,14.6,15.5,7.4,1164,https://afsanareader.com/books/the-iron-heel.html
+Anne of Avonlea,L. M. Montgomery,1909,Easy,89105,11.7,13.7,7.4,47,https://afsanareader.com/books/anne-of-avonlea.html
+The Secret Agent,Joseph Conrad,1907,Hard,91085,14.5,18.4,7.6,974,https://afsanareader.com/books/the-secret-agent.html
+From the Earth to the Moon,Jules Verne,1865,Medium,91676,17.7,18.7,7.6,83,https://afsanareader.com/books/from-the-earth-to-the-moon.html
+Heidi,Johanna Spyri,1881,Easy,92228,23.2,10.3,7.7,1448,https://afsanareader.com/books/heidi.html
+The Memoirs of Sherlock Holmes,Arthur Conan Doyle,1894,Easy,96255,17.2,12.2,8.0,834,https://afsanareader.com/books/the-memoirs-of-sherlock-holmes.html
+Grimms' Fairy Tales,Jacob and Wilhelm Grimm,1812,Easy,101631,21.9,10.7,8.5,2591,https://afsanareader.com/books/grimms-fairy-tales.html
+Politics,Aristotle,-350,Hard,101855,57.7,12.4,8.5,6762,https://afsanareader.com/books/politics.html
+The Story of an African Farm,Olive Schreiner,1883,Medium,102719,15.6,12.4,8.6,1441,https://afsanareader.com/books/the-story-of-an-african-farm.html
+The Age of Innocence,Edith Wharton,1920,Medium,102945,20.8,14.9,8.6,541,https://afsanareader.com/books/the-age-of-innocence.html
+Anne of Green Gables,L. M. Montgomery,1908,Easy,103540,15.1,13.6,8.6,45,https://afsanareader.com/books/anne-of-green-gables.html
+Hard Times,Charles Dickens,1854,Medium,104336,17.7,14.0,8.7,786,https://afsanareader.com/books/hard-times.html
+Twenty Thousand Leagues under the Sea,Jules Verne,1870,Medium,105182,16.6,18.1,8.8,164,https://afsanareader.com/books/twenty-thousand-leagues-under-the-sea.html
+The Adventures of Sherlock Holmes,Arthur Conan Doyle,1892,Easy,105286,16.7,12.7,8.8,1661,https://afsanareader.com/books/the-adventures-of-sherlock-holmes.html
+Gulliver's Travels,Jonathan Swift,1726,Hard,105375,37.0,16.0,8.8,829,https://afsanareader.com/books/gullivers-travels.html
+The Theory of the Leisure Class,Thorstein Veblen,1899,Hard,106424,33.6,21.2,8.9,833,https://afsanareader.com/books/the-theory-of-the-leisure-class.html
+The House of the Seven Gables,Nathaniel Hawthorne,1851,Hard,106935,22.9,19.3,8.9,77,https://afsanareader.com/books/the-house-of-the-seven-gables.html
+Kim,Rudyard Kipling,1901,Medium,107516,12.8,16.9,9.0,2226,https://afsanareader.com/books/kim.html
+The Aeneid,Virgil,-19,Hard,107714,,29.1,9.0,228,https://afsanareader.com/books/the-aeneid.html
+Pensées,Blaise Pascal,1670,Hard,108018,16.6,15.3,9.0,18269,https://afsanareader.com/books/pensees.html
+Howards End,E. M. Forster,1910,Medium,110157,12.4,13.1,9.2,2891,https://afsanareader.com/books/howards-end.html
+The Arabian Nights Entertainments,Edited by Andrew Lang,1898,Easy,111936,23.6,13.3,9.3,128,https://afsanareader.com/books/the-arabian-nights-entertainments.html
+The Confessions of St. Augustine,Augustine of Hippo,400,Hard,112118,30.4,16.1,9.3,3296,https://afsanareader.com/books/the-confessions-of-st-augustine.html
+The Return of Sherlock Holmes,Arthur Conan Doyle,1905,Easy,113180,15.4,12.9,9.4,108,https://afsanareader.com/books/the-return-of-sherlock-holmes.html
+Thus Spake Zarathustra,Friedrich Nietzsche,1883,Hard,113190,15.5,20.7,9.4,1998,https://afsanareader.com/books/thus-spake-zarathustra.html
+Adventures of Huckleberry Finn,Mark Twain,1884,Medium,113358,18.5,11.8,9.4,76,https://afsanareader.com/books/adventures-of-huckleberry-finn.html
+The Nicomachean Ethics,Aristotle,-340,Hard,113507,38.0,12.4,9.5,8438,https://afsanareader.com/books/the-nicomachean-ethics.html
+The Reign of Greed,José Rizal,1891,Medium,116036,20.4,17.7,9.7,10676,https://afsanareader.com/books/the-reign-of-greed.html
+Madame Bovary,Gustave Flaubert,1857,Medium,116810,17.2,17.0,9.7,2413,https://afsanareader.com/books/madame-bovary.html
+Walden,Henry David Thoreau,1854,Medium,116910,27.8,16.8,9.7,205,https://afsanareader.com/books/walden.html
+Wuthering Heights,Emily Brontë,1847,Hard,117079,17.3,17.7,9.8,768,https://afsanareader.com/books/wuthering-heights.html
+The Mayor of Casterbridge,Thomas Hardy,1886,Medium,117714,18.0,14.7,9.8,143,https://afsanareader.com/books/the-mayor-of-casterbridge.html
+"The Portrait of a Lady, Volume 1",Henry James,1881,Hard,118134,17.2,12.8,9.8,2833,https://afsanareader.com/books/the-portrait-of-a-lady-volume-1.html
+A Connecticut Yankee in King Arthur's Court,Mark Twain,1889,Medium,119105,19.0,14.9,9.9,86,https://afsanareader.com/books/a-connecticut-yankee-in-king-arthurs-court.html
+White Nights and Other Stories,Fyodor Dostoevsky,1848,Easy,119496,16.9,13.8,10.0,36034,https://afsanareader.com/books/white-nights-and-other-stories.html
+Sense and Sensibility,Jane Austen,1811,Medium,120052,23.9,13.1,10.0,161,https://afsanareader.com/books/sense-and-sensibility.html
+Robinson Crusoe,Daniel Defoe,1719,Medium,121569,50.3,11.7,10.1,521,https://afsanareader.com/books/robinson-crusoe.html
+The Social Contract and Discourses,Jean-Jacques Rousseau,1762,Hard,123614,33.2,14.6,10.3,46333,https://afsanareader.com/books/the-social-contract-and-discourses.html
+Leaves of Grass,Walt Whitman,1855,Medium,124038,,21.8,10.3,1322,https://afsanareader.com/books/leaves-of-grass.html
+The Death of Ivan Ilyitch and Other Stories,Leo Tolstoy,1886,Easy,124868,17.6,13.8,10.4,79990,https://afsanareader.com/books/the-death-of-ivan-ilyitch-and-other-stories.html
+Babbitt,Sinclair Lewis,1922,Medium,125548,16.0,16.1,10.5,1156,https://afsanareader.com/books/babbitt.html
+Pride and Prejudice,Jane Austen,1813,Medium,127858,20.8,13.1,10.7,1342,https://afsanareader.com/books/pride-and-prejudice.html
+The Odyssey,Homer,-700,Medium,129757,28.4,11.5,10.8,1727,https://afsanareader.com/books/the-odyssey.html
+The Sketch-Book of Geoffrey Crayon,Washington Irving,1820,Hard,129762,30.0,22.0,10.8,2048,https://afsanareader.com/books/the-sketch-book-of-geoffrey-crayon.html
+Lord Jim,Joseph Conrad,1900,Hard,131047,14.5,16.7,10.9,5658,https://afsanareader.com/books/lord-jim.html
+The House of Mirth,Edith Wharton,1905,Medium,131229,22.2,16.0,10.9,284,https://afsanareader.com/books/the-house-of-mirth.html
+The Story of My Life,Helen Keller,1903,Medium,135344,19.7,12.3,11.3,2397,https://afsanareader.com/books/the-story-of-my-life.html
+My Bondage and My Freedom,Frederick Douglass,1855,Medium,136331,24.6,16.3,11.4,202,https://afsanareader.com/books/my-bondage-and-my-freedom.html
+A Tale of Two Cities,Charles Dickens,1859,Hard,137429,18.6,14.5,11.5,98,https://afsanareader.com/books/a-tale-of-two-cities.html
+The Monk,Matthew Lewis,1796,Hard,137480,17.5,19.8,11.5,601,https://afsanareader.com/books/the-monk.html
+The Voyage Out,Virginia Woolf,1915,Medium,137559,16.6,13.3,11.5,144,https://afsanareader.com/books/the-voyage-out.html
+The Blue Fairy Book,Edited by Andrew Lang,1889,Easy,139107,24.3,11.6,11.6,503,https://afsanareader.com/books/the-blue-fairy-book.html
+Far from the Madding Crowd,Thomas Hardy,1874,Medium,139577,17.2,16.0,11.6,107,https://afsanareader.com/books/far-from-the-madding-crowd.html
+Martin Eden,Jack London,1909,Easy,140566,15.4,14.9,11.7,1056,https://afsanareader.com/books/martin-eden.html
+The Return of the Native,Thomas Hardy,1878,Medium,143517,16.6,14.1,12.0,122,https://afsanareader.com/books/the-return-of-the-native.html
+Dead Souls,Nikolai Gogol,1842,Medium,143614,20.5,16.6,12.0,1081,https://afsanareader.com/books/dead-souls.html
+Jude the Obscure,Thomas Hardy,1895,Medium,146929,16.4,13.4,12.2,153,https://afsanareader.com/books/jude-the-obscure.html
+Life on the Mississippi,Mark Twain,1883,Medium,147391,21.5,14.8,12.3,245,https://afsanareader.com/books/life-on-the-mississippi.html
+The Last of the Mohicans,James Fenimore Cooper,1826,Hard,148989,24.3,19.5,12.4,940,https://afsanareader.com/books/the-last-of-the-mohicans.html
+The Jungle,Upton Sinclair,1906,Medium,151367,23.0,12.7,12.6,140,https://afsanareader.com/books/the-jungle.html
+The Expedition of Humphry Clinker,Tobias Smollett,1771,Hard,151399,48.8,18.6,12.6,2160,https://afsanareader.com/books/the-expedition-of-humphry-clinker.html
+Tess of the d'Urbervilles,Thomas Hardy,1891,Medium,152678,19.2,15.3,12.7,110,https://afsanareader.com/books/tess-of-the-durbervilles.html
+Sister Carrie,Theodore Dreiser,1900,Medium,157951,12.8,12.7,13.2,233,https://afsanareader.com/books/sister-carrie.html
+Oliver Twist,Charles Dickens,1838,Medium,159717,17.8,16.0,13.3,730,https://afsanareader.com/books/oliver-twist.html
+Mansfield Park,Jane Austen,1814,Medium,160635,23.3,12.2,13.4,141,https://afsanareader.com/books/mansfield-park.html
+Emma,Jane Austen,1815,Medium,161111,21.1,11.7,13.4,158,https://afsanareader.com/books/emma.html
+Dracula,Bram Stoker,1897,Medium,162259,18.1,11.5,13.5,345,https://afsanareader.com/books/dracula.html
+The Country of the Blind and Other Stories,H. G. Wells,1911,Easy,162669,16.3,16.6,13.6,11870,https://afsanareader.com/books/the-country-of-the-blind-and-other-stories.html
+"Le Morte d'Arthur, Volume 1",Thomas Malory,1485,Hard,169033,26.1,16.6,14.1,1251,https://afsanareader.com/books/le-morte-darthur-volume-1.html
+Roughing It,Mark Twain,1872,Medium,171050,23.1,16.8,14.3,3177,https://afsanareader.com/books/roughing-it.html
+The Tenant of Wildfell Hall,Anne Brontë,1848,Medium,171147,24.0,15.7,14.3,969,https://afsanareader.com/books/the-tenant-of-wildfell-hall.html
+Nostromo,Joseph Conrad,1904,Hard,171970,16.9,17.8,14.3,2021,https://afsanareader.com/books/nostromo.html
+The Last Man,Mary Shelley,1826,Hard,176539,25.1,21.2,14.7,18247,https://afsanareader.com/books/the-last-man.html
+The Social Cancer,José Rizal,1887,Medium,176912,18.5,16.7,14.7,6737,https://afsanareader.com/books/the-social-cancer.html
+North and South,Elizabeth Gaskell,1855,Medium,183587,17.2,12.6,15.3,4276,https://afsanareader.com/books/north-and-south.html
+Uncle Tom's Cabin,Harriet Beecher Stowe,1852,Medium,183625,18.2,14.6,15.3,203,https://afsanareader.com/books/uncle-toms-cabin.html
+Notre-Dame de Paris,Victor Hugo,1831,Hard,186256,17.2,20.5,15.5,2610,https://afsanareader.com/books/notre-dame-de-paris.html
+Great Expectations,Charles Dickens,1861,Medium,186711,19.8,12.8,15.6,1400,https://afsanareader.com/books/great-expectations.html
+"Dream of the Red Chamber, Book I",Cao Xueqin,1791,Hard,186838,27.6,15.4,15.6,9603,https://afsanareader.com/books/dream-of-the-red-chamber-book-i.html
+Jane Eyre,Charlotte Brontë,1847,Medium,188411,20.0,17.1,15.7,1260,https://afsanareader.com/books/jane-eyre.html
+The Iliad,Homer,-750,Hard,189401,,28.4,15.8,6130,https://afsanareader.com/books/the-iliad.html
+Tristram Shandy,Laurence Sterne,1759,Hard,189925,46.2,16.3,15.8,1079,https://afsanareader.com/books/tristram-shandy.html
+Little Women,Louisa May Alcott,1868,Easy,193943,21.4,14.0,16.2,37106,https://afsanareader.com/books/little-women.html
+The Mysterious Island,Jules Verne,1874,Medium,194116,18.7,16.9,16.2,1268,https://afsanareader.com/books/the-mysterious-island.html
+Ivanhoe,Walter Scott,1819,Hard,194946,28.3,21.3,16.2,82,https://afsanareader.com/books/ivanhoe.html
+Villette,Charlotte Brontë,1853,Medium,196526,20.0,18.7,16.4,9182,https://afsanareader.com/books/villette.html
+The Innocents Abroad,Mark Twain,1869,Medium,196815,22.4,17.1,16.4,3176,https://afsanareader.com/books/the-innocents-abroad.html
+Swann's Way,Marcel Proust,1913,Hard,196964,39.7,14.6,16.4,7178,https://afsanareader.com/books/swanns-way.html
+The Moonstone,Wilkie Collins,1868,Medium,197536,16.5,12.0,16.5,155,https://afsanareader.com/books/the-moonstone.html
+The History of the Peloponnesian War,Thucydides,-400,Hard,205160,39.2,13.2,17.1,7142,https://afsanareader.com/books/the-history-of-the-peloponnesian-war.html
+Crime and Punishment,Fyodor Dostoevsky,1866,Medium,205162,13.2,13.1,17.1,2554,https://afsanareader.com/books/crime-and-punishment.html
+The Mill on the Floss,George Eliot,1860,Medium,209394,23.1,14.0,17.4,6688,https://afsanareader.com/books/the-mill-on-the-floss.html
+Moby Dick,Herman Melville,1851,Hard,216603,22.1,20.9,18.1,2701,https://afsanareader.com/books/moby-dick.html
+The Republic,Plato,-375,Hard,217257,28.9,13.8,18.1,1497,https://afsanareader.com/books/the-republic.html
+Adam Bede,George Eliot,1859,Hard,217309,23.9,13.4,18.1,507,https://afsanareader.com/books/adam-bede.html
+The Old Curiosity Shop,Charles Dickens,1841,Medium,218809,21.5,15.5,18.2,700,https://afsanareader.com/books/the-old-curiosity-shop.html
+The Three Musketeers,Alexandre Dumas,1844,Medium,230490,16.8,14.8,19.2,1257,https://afsanareader.com/books/the-three-musketeers.html
+The Lives of the Twelve Caesars,Suetonius,121,Hard,230604,25.7,18.9,19.2,6400,https://afsanareader.com/books/the-lives-of-the-twelve-caesars.html
+Twenty Years After,Alexandre Dumas,1845,Medium,243479,15.3,14.2,20.3,1259,https://afsanareader.com/books/twenty-years-after.html
+The Idiot,Fyodor Dostoevsky,1869,Medium,244613,15.2,11.9,20.4,2638,https://afsanareader.com/books/the-idiot.html
+The Woman in White,Wilkie Collins,1860,Medium,248343,18.4,12.9,20.7,583,https://afsanareader.com/books/the-woman-in-white.html
+The Possessed,Fyodor Dostoevsky,1872,Hard,255476,14.7,13.8,21.3,8117,https://afsanareader.com/books/the-possessed.html
+Of Human Bondage,W. Somerset Maugham,1915,Easy,260956,16.5,12.3,21.7,351,https://afsanareader.com/books/of-human-bondage.html
+Ulysses,James Joyce,1922,Hard,264493,10.8,22.0,22.0,4300,https://afsanareader.com/books/ulysses.html
+The Confessions of Jean-Jacques Rousseau,Jean-Jacques Rousseau,1782,Hard,275703,32.5,15.7,23.0,3913,https://afsanareader.com/books/the-confessions-of-jean-jacques-rousseau.html
+The Canterbury Tales,Geoffrey Chaucer,1400,Hard,277955,,23.9,23.2,2383,https://afsanareader.com/books/the-canterbury-tales.html
+The Mysteries of Udolpho,Ann Radcliffe,1794,Hard,292241,28.9,18.4,24.4,3268,https://afsanareader.com/books/the-mysteries-of-udolpho.html
+The Pickwick Papers,Charles Dickens,1837,Medium,305046,19.4,18.3,25.4,580,https://afsanareader.com/books/the-pickwick-papers.html
+Vanity Fair,William Makepeace Thackeray,1848,Medium,306892,23.0,15.5,25.6,599,https://afsanareader.com/books/vanity-fair.html
+The Decameron,Giovanni Boccaccio,1353,Hard,308699,43.2,18.1,25.7,23700,https://afsanareader.com/books/the-decameron.html
+Middlemarch,George Eliot,1871,Hard,320413,21.3,13.9,26.7,145,https://afsanareader.com/books/middlemarch.html
+Gargantua and Pantagruel,François Rabelais,1532,Hard,322997,24.2,20.2,26.9,1200,https://afsanareader.com/books/gargantua-and-pantagruel.html
+Nicholas Nickleby,Charles Dickens,1839,Medium,326308,20.6,16.2,27.2,967,https://afsanareader.com/books/nicholas-nickleby.html
+Our Mutual Friend,Charles Dickens,1865,Hard,328636,16.7,14.0,27.4,883,https://afsanareader.com/books/our-mutual-friend.html
+Little Dorrit,Charles Dickens,1857,Hard,341595,19.1,13.6,28.5,963,https://afsanareader.com/books/little-dorrit.html
+Anna Karenina,Leo Tolstoy,1878,Medium,351857,16.7,12.7,29.3,1399,https://afsanareader.com/books/anna-karenina.html
+The Brothers Karamazov,Fyodor Dostoevsky,1880,Hard,352553,14.2,13.4,29.4,28054,https://afsanareader.com/books/the-brothers-karamazov.html
+"The History of Tom Jones, a Foundling",Henry Fielding,1749,Hard,352653,31.1,16.0,29.4,6593,https://afsanareader.com/books/the-history-of-tom-jones-a-foundling.html
+Bleak House,Charles Dickens,1853,Hard,357749,17.9,13.5,29.8,1023,https://afsanareader.com/books/bleak-house.html
+David Copperfield,Charles Dickens,1850,Medium,359049,18.9,13.3,29.9,766,https://afsanareader.com/books/david-copperfield.html
+Don Quixote,Miguel de Cervantes,1605,Hard,430043,44.0,15.1,35.8,996,https://afsanareader.com/books/don-quixote.html
+The Count of Monte Cristo,Alexandre Dumas,1844,Medium,464608,19.3,15.3,38.7,1184,https://afsanareader.com/books/the-count-of-monte-cristo.html
+War and Peace,Leo Tolstoy,1869,Medium,566508,17.3,14.3,47.2,2600,https://afsanareader.com/books/war-and-peace.html
+Les Misérables,Victor Hugo,1862,Medium,570748,16.5,18.0,47.6,135,https://afsanareader.com/books/les-miserables.html
